@@ -1,0 +1,1544 @@
+{
+  "parameters": {
+    "k": 2,
+    "random_state": 97,
+    "n_init": 3,
+    "blocks": [
+      "text"
+    ],
+    "geometry": "euclidean",
+    "init": "k-means++",
+    "scope": "all",
+    "max_iter": 300
+  },
+  "objective": 126.96051531751962,
+  "iterations": 6,
+  "converged": true,
+  "centers": {
+    "text": [
+      [
+        0.006316765218819371,
+        0.005329151857081684,
+        0.00552413370351664,
+        0.009616469821175914,
+        0.010344096781852764,
+        0.0,
+        0.01972844414332411,
+        0.008629831700989077,
+        0.014147814694204255,
+        0.0330838819272351,
+        0.008522084112021919,
+        0.035273278194715214,
+        0.0030195885049616677,
+        0.0066469571767123654,
+        0.008069463859107588,
+        0.009807143753242861,
+        0.008289184984071595,
+        0.017173922601467606,
+        0.013118604299734719,
+        0.0031979448831585063,
+        0.005114197202102986,
+        0.003609051167955089,
+        0.00904930008695161,
+        0.012455775345651881,
+        0.010255618555267723,
+        0.00800939317286389,
+        0.006766522763921785,
+        0.009830924160532207,
+        0.006586164753620112,
+        0.005121223217031559,
+        0.005666531442092398,
+        0.004142391511201531,
+        0.00836848963634854,
+        0.0,
+        0.010818497812433128,
+        0.011029404465976445,
+        0.019808829326879607,
+        0.003980934084726593,
+        0.0,
+        0.011238924991237048,
+        0.009535375741046955,
+        0.004995580664191809,
+        0.01210034485184849,
+        0.006438915157177942,
+        0.019255032791113454,
+        0.005910871282207357,
+        0.00891613721169631,
+        0.006272908040594856,
+        0.0033882198704616056,
+        0.004409534682077506,
+        0.007488501316577286,
+        0.008554345542402444,
+        0.011391392354168748,
+        0.009803320597872853,
+        0.0070267994926518805,
+        0.011914285193123583,
+        0.0,
+        0.03323252780287984,
+        0.04153497602360917,
+        0.023133553374752532,
+        0.00432987186997647,
+        0.008555810291568138,
+        0.011274628480036969,
+        0.00607769980183806,
+        0.011797032614036931,
+        0.004871789332237848,
+        0.00651866893555335,
+        0.006076272437412078,
+        0.040403456413649265,
+        0.00802566058446257,
+        0.003991751487076971,
+        0.005886666235428238,
+        0.008796970691464075,
+        0.01293112464767009,
+        0.009587369177187183,
+        0.008078428028773009,
+        0.0020967657171114666,
+        0.007403294937342731,
+        0.00603641725846896,
+        0.010906451946399165,
+        0.0,
+        0.00983951839105022,
+        0.008555085742604855,
+        0.009564487717334817,
+        0.02497629593222159,
+        0.0044351711395382515,
+        0.006648512794476158,
+        0.006217533388120174,
+        0.006726536498270001,
+        0.0076317508956250165,
+        0.005751515065174679,
+        0.10018537665831143,
+        0.02009956644958242,
+        0.015174510992536007,
+        0.007979942636838537,
+        0.010276617833112501,
+        0.0,
+        0.0013966813499205954,
+        0.008030433072240776,
+        0.0034219213203398203,
+        0.0,
+        0.008826518905322702,
+        0.006714356029777629,
+        0.003654752539210933,
+        0.004278585591823462,
+        0.011645482012488268,
+        0.0,
+        0.0076200700075936935,
+        0.0,
+        0.01661892818053395,
+        0.097256724607629,
+        0.0,
+        0.009130783560076516,
+        0.030933095971005697,
+        0.007426318302119881,
+        0.009962183258221492,
+        0.0,
+        0.009105267236891687,
+        0.009159837928635974,
+        0.006771866237056829,
+        0.0025968045052874268,
+        0.003951726063903869,
+        0.09086671118498675,
+        0.0,
+        0.007102379571364083,
+        0.03259811835793173,
+        0.004409534682077506,
+        0.0,
+        0.004923182214957776,
+        0.0053615294713506775,
+        0.008338732969290146,
+        0.020917518466807436,
+        0.01720447614884096,
+        0.010709023181045935,
+        0.003656888945433098,
+        0.010015697337989803,
+        0.011461183611780728,
+        0.0046058766079598145,
+        0.009408404010607777,
+        0.011157467650340475,
+        0.002993760255265225,
+        0.0413359741480369,
+        0.005001203084542478,
+        0.018217079964481873,
+        0.009315973376715513,
+        0.009193938746388061,
+        0.005012794733123307,
+        0.00400517780495407,
+        0.0076867221883534275,
+        0.01153306152630068,
+        0.009868300140599733,
+        0.0030195885049616677,
+        0.005578550927935268,
+        0.08480309399864727,
+        0.0,
+        0.007022663948980168,
+        0.006026559878816657,
+        0.010585738249976329,
+        0.007564633638050204,
+        0.003980934084726593,
+        0.0019072305367418643,
+        0.0037202856876996874,
+        0.008212354678638505,
+        0.0105607194746439,
+        0.007064795865289382,
+        0.006924198048911133,
+        0.003576629505529517,
+        0.007665936243160462,
+        0.011875274705997349,
+        0.00504792439020536,
+        0.009342380734727304,
+        0.011110493142312907,
+        0.0020456257940900647,
+        0.013550988375909706,
+        0.020118165203024046,
+        0.0020967657171114666,
+        0.048029598186670346,
+        0.0075691282941382654,
+        0.008372247864196505,
+        0.0,
+        0.014609858067582839,
+        0.012275032383680539,
+        0.007516989771698094,
+        0.0061368773822701944,
+        0.01887739203147922,
+        0.004522965695336329,
+        0.012135996794650203,
+        0.009426824006209613,
+        0.010552837510333413,
+        0.01374655788519042,
+        0.008473094604483708,
+        0.010733902665724257,
+        0.024121926643014817,
+        0.006997800775889126,
+        0.002078401284869308,
+        0.0,
+        0.0030195885049616677,
+        0.09666106249059565,
+        0.00840153272124271,
+        0.0014835694617762424,
+        0.0030244574999200922,
+        0.006003369444325068,
+        0.008598282485635881,
+        0.004508026961696335
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.027836213640411972,
+        0.00737162789170364,
+        0.0,
+        0.0,
+        0.02287276350354204,
+        0.0,
+        0.10861055112922494,
+        0.012592819000781946,
+        0.0,
+        0.0,
+        0.0,
+        0.022128774998367844,
+        0.009657701951904515,
+        0.008683208887857185,
+        0.008285926914319099,
+        0.0,
+        0.0084543392358937,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.028844749670725183,
+        0.028613244418245025,
+        0.0,
+        0.016258339866418715,
+        0.011128154735118884,
+        0.008341795601782609,
+        0.019143783873515716,
+        0.0,
+        0.0,
+        0.009495332879607648,
+        0.0,
+        0.0,
+        0.02539380240145881,
+        0.016463254026387632,
+        0.0,
+        0.007800645765165658,
+        0.00891475229235946,
+        0.0076550998126844625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.023626194336035466,
+        0.3206076227375442,
+        0.0,
+        0.0,
+        0.009525181749501973,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.007206764314341374,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.008392643282582088,
+        0.0,
+        0.0,
+        0.010987338197287505,
+        0.0,
+        0.012592819000781946,
+        0.0,
+        0.0,
+        0.0,
+        0.028255763478108965,
+        0.0,
+        0.0,
+        0.0,
+        0.019063298222630233,
+        0.0,
+        0.0,
+        0.0,
+        0.016878116771509757,
+        0.011402668900092606,
+        0.009662265582589378,
+        0.006152089630925927,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.024156320107083223,
+        0.031117585945623534,
+        0.0,
+        0.015171855100141766,
+        0.03659501612555127,
+        0.0,
+        0.0,
+        0.00964845099390807,
+        0.0076550998126844625,
+        0.0,
+        0.06351609631881518,
+        0.0,
+        0.026165898111670152,
+        0.014053960173259394,
+        0.004121826858098436,
+        0.02604375976474576,
+        0.0,
+        0.038813960824187775,
+        0.0,
+        0.0,
+        0.029635565541972622,
+        0.0,
+        0.0,
+        0.0,
+        0.00964845099390807,
+        0.009691026925871921,
+        0.004218895505292528,
+        0.019614514030006736,
+        0.008392643282582088,
+        0.0,
+        0.012112033014696655,
+        0.0216073658943043,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.007424232499606332,
+        0.0183864459306613,
+        0.0,
+        0.020986581568285763,
+        0.016220191683787827,
+        0.0,
+        0.0,
+        0.01406341492159916,
+        0.024490581068245688,
+        0.016557192521569033,
+        0.015740479585771305,
+        0.0,
+        0.02681973451790238,
+        0.009662265582589378,
+        0.0076550998126844625,
+        0.0,
+        0.0,
+        0.0,
+        0.01406341492159916,
+        0.009096376956138767,
+        0.057623424846514115,
+        0.025944016950788948,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0076550998126844625,
+        0.008285926914319099,
+        0.0156538876403312,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.024630418347389278,
+        0.0,
+        0.0,
+        0.011160174794113036,
+        0.0,
+        0.0,
+        0.009495332879607648,
+        0.0,
+        0.018487680977312036,
+        0.009525181749501973,
+        0.0,
+        0.0,
+        0.007853241875165541,
+        0.028048711513250675,
+        0.007116680338184448,
+        0.0,
+        0.011819094967674465,
+        0.0076550998126844625,
+        0.0,
+        0.024282813647926067,
+        0.012843411819642816,
+        0.03114548255998273,
+        0.02310347251827432,
+        0.0,
+        0.0,
+        0.0,
+        0.017732532065539753,
+        0.0,
+        0.20596556205958483,
+        0.058440457994703494,
+        0.00891475229235946,
+        0.004190640077150221,
+        0.0,
+        0.01403614872565581,
+        0.012794956654092351,
+        0.007853241875165541,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "assignments": [
+    {
+      "repository_id": 1,
+      "full_name": "pandas-dev/pandas",
+      "cluster": 1,
+      "center_cost": 0.7699234286597965
+    },
+    {
+      "repository_id": 2,
+      "full_name": "sinaptik-ai/pandas-ai",
+      "cluster": 0,
+      "center_cost": 0.9559822326029428
+    },
+    {
+      "repository_id": 3,
+      "full_name": "microsoft/data-formulator",
+      "cluster": 1,
+      "center_cost": 0.7904780540627183
+    },
+    {
+      "repository_id": 4,
+      "full_name": "Data-Centric-AI-Community/fg-data-profiling",
+      "cluster": 1,
+      "center_cost": 0.8627732006764877
+    },
+    {
+      "repository_id": 5,
+      "full_name": "IAmTomShaw/f1-race-replay",
+      "cluster": 1,
+      "center_cost": 0.861797992026677
+    },
+    {
+      "repository_id": 6,
+      "full_name": "donnemartin/dev-setup",
+      "cluster": 0,
+      "center_cost": 0.9630995304278209
+    },
+    {
+      "repository_id": 7,
+      "full_name": "ujjwalkarn/DataSciencePython",
+      "cluster": 0,
+      "center_cost": 0.8345242567900959
+    },
+    {
+      "repository_id": 8,
+      "full_name": "biolab/orange3",
+      "cluster": 1,
+      "center_cost": 0.7641577769673751
+    },
+    {
+      "repository_id": 9,
+      "full_name": "rasbt/mlxtend",
+      "cluster": 0,
+      "center_cost": 0.857852312826707
+    },
+    {
+      "repository_id": 10,
+      "full_name": "LifeArchiveProject/WeChatDataAnalysis",
+      "cluster": 0,
+      "center_cost": 0.07332403295870277
+    },
+    {
+      "repository_id": 11,
+      "full_name": "kayak/pypika",
+      "cluster": 0,
+      "center_cost": 0.919221848819854
+    },
+    {
+      "repository_id": 12,
+      "full_name": "airbnb/streamalert",
+      "cluster": 1,
+      "center_cost": 0.8394455732281754
+    },
+    {
+      "repository_id": 13,
+      "full_name": "secretflow/secretflow",
+      "cluster": 0,
+      "center_cost": 0.8114861665760902
+    },
+    {
+      "repository_id": 14,
+      "full_name": "aipoch/medical-research-skills",
+      "cluster": 0,
+      "center_cost": 0.9975890304544814
+    },
+    {
+      "repository_id": 15,
+      "full_name": "bitly/data_hacks",
+      "cluster": 1,
+      "center_cost": 0.8486587068717879
+    },
+    {
+      "repository_id": 16,
+      "full_name": "bellingcat/octosuite",
+      "cluster": 1,
+      "center_cost": 0.9140658377912207
+    },
+    {
+      "repository_id": 17,
+      "full_name": "zi-yue-1129/DATAGEN",
+      "cluster": 0,
+      "center_cost": 0.985333327720366
+    },
+    {
+      "repository_id": 18,
+      "full_name": "apachecn/python_data_analysis_and_mining_action",
+      "cluster": 0,
+      "center_cost": 0.07332403295870277
+    },
+    {
+      "repository_id": 19,
+      "full_name": "MaxHalford/prince",
+      "cluster": 1,
+      "center_cost": 0.8326459219154416
+    },
+    {
+      "repository_id": 20,
+      "full_name": "DataBrewery/cubes",
+      "cluster": 0,
+      "center_cost": 0.9032546865239499
+    },
+    {
+      "repository_id": 21,
+      "full_name": "nfstream/nfstream",
+      "cluster": 0,
+      "center_cost": 0.9569106727772732
+    },
+    {
+      "repository_id": 22,
+      "full_name": "wireservice/agate",
+      "cluster": 1,
+      "center_cost": 0.8546773027055479
+    },
+    {
+      "repository_id": 23,
+      "full_name": "alpacahq/alpaca-mcp-server",
+      "cluster": 0,
+      "center_cost": 1.005711635163853
+    },
+    {
+      "repository_id": 24,
+      "full_name": "LeonChaoX/qinyan-academic-skills",
+      "cluster": 0,
+      "center_cost": 0.9455763526652678
+    },
+    {
+      "repository_id": 25,
+      "full_name": "pgalko/BambooAI",
+      "cluster": 0,
+      "center_cost": 0.9631574509829928
+    },
+    {
+      "repository_id": 26,
+      "full_name": "ccbogel/QualCoder",
+      "cluster": 0,
+      "center_cost": 0.9970857377887039
+    },
+    {
+      "repository_id": 27,
+      "full_name": "program-spiritual/DataAnalysisInAction",
+      "cluster": 1,
+      "center_cost": 0.9382231470249003
+    },
+    {
+      "repository_id": 28,
+      "full_name": "TheisTrue/DataAnalysis",
+      "cluster": 0,
+      "center_cost": 0.07332403295870277
+    },
+    {
+      "repository_id": 29,
+      "full_name": "zhangyinghahaha/data_analysis",
+      "cluster": 0,
+      "center_cost": 0.07332403295870277
+    },
+    {
+      "repository_id": 30,
+      "full_name": "EmbraceAGI/LifeReloaded",
+      "cluster": 1,
+      "center_cost": 0.7587861786790593
+    },
+    {
+      "repository_id": 31,
+      "full_name": "huggingface/transformers",
+      "cluster": 0,
+      "center_cost": 0.9023411817623725
+    },
+    {
+      "repository_id": 32,
+      "full_name": "fighting41love/funNLP",
+      "cluster": 0,
+      "center_cost": 0.9129994666321277
+    },
+    {
+      "repository_id": 33,
+      "full_name": "josephmisiti/awesome-machine-learning",
+      "cluster": 0,
+      "center_cost": 0.942572193802204
+    },
+    {
+      "repository_id": 34,
+      "full_name": "scikit-learn/scikit-learn",
+      "cluster": 0,
+      "center_cost": 0.7579387634087309
+    },
+    {
+      "repository_id": 35,
+      "full_name": "gradio-app/gradio",
+      "cluster": 0,
+      "center_cost": 0.8840265765573214
+    },
+    {
+      "repository_id": 36,
+      "full_name": "eriklindernoren/ML-From-Scratch",
+      "cluster": 0,
+      "center_cost": 0.8622183523337466
+    },
+    {
+      "repository_id": 37,
+      "full_name": "harvard-edge/cs249r_book",
+      "cluster": 0,
+      "center_cost": 0.9100399151868466
+    },
+    {
+      "repository_id": 38,
+      "full_name": "Ebazhanov/linkedin-skill-assessments-quizzes",
+      "cluster": 0,
+      "center_cost": 0.9420534943192114
+    },
+    {
+      "repository_id": 39,
+      "full_name": "onnx/onnx",
+      "cluster": 0,
+      "center_cost": 0.8817398781791481
+    },
+    {
+      "repository_id": 40,
+      "full_name": "RasaHQ/rasa",
+      "cluster": 0,
+      "center_cost": 0.8877493880404337
+    },
+    {
+      "repository_id": 41,
+      "full_name": "stas00/ml-engineering",
+      "cluster": 0,
+      "center_cost": 0.8800296950033872
+    },
+    {
+      "repository_id": 42,
+      "full_name": "ddbourgin/numpy-ml",
+      "cluster": 0,
+      "center_cost": 0.9015788080096432
+    },
+    {
+      "repository_id": 43,
+      "full_name": "aleju/imgaug",
+      "cluster": 0,
+      "center_cost": 0.8074004970292197
+    },
+    {
+      "repository_id": 44,
+      "full_name": "gunthercox/ChatterBot",
+      "cluster": 0,
+      "center_cost": 0.9347720060304319
+    },
+    {
+      "repository_id": 45,
+      "full_name": "microsoft/nni",
+      "cluster": 0,
+      "center_cost": 0.9341097649156205
+    },
+    {
+      "repository_id": 46,
+      "full_name": "djl11/ivy",
+      "cluster": 0,
+      "center_cost": 0.8874636341986488
+    },
+    {
+      "repository_id": 47,
+      "full_name": "apache/tvm",
+      "cluster": 0,
+      "center_cost": 0.7566509394768781
+    },
+    {
+      "repository_id": 48,
+      "full_name": "cleanlab/cleanlab",
+      "cluster": 1,
+      "center_cost": 0.8472429044577887
+    },
+    {
+      "repository_id": 49,
+      "full_name": "rushter/MLAlgorithms",
+      "cluster": 0,
+      "center_cost": 0.9467089208570219
+    },
+    {
+      "repository_id": 50,
+      "full_name": "doccano/doccano",
+      "cluster": 0,
+      "center_cost": 0.9042884726017615
+    },
+    {
+      "repository_id": 51,
+      "full_name": "Yorko/mlcourse.ai",
+      "cluster": 0,
+      "center_cost": 0.8774906809535363
+    },
+    {
+      "repository_id": 52,
+      "full_name": "databrickslabs/dolly",
+      "cluster": 0,
+      "center_cost": 0.8952574664083666
+    },
+    {
+      "repository_id": 53,
+      "full_name": "Jack-Cherish/Machine-Learning",
+      "cluster": 0,
+      "center_cost": 0.07332403295870277
+    },
+    {
+      "repository_id": 54,
+      "full_name": "sktime/sktime",
+      "cluster": 0,
+      "center_cost": 0.8950829658990802
+    },
+    {
+      "repository_id": 55,
+      "full_name": "anbeime/skill",
+      "cluster": 0,
+      "center_cost": 0.9400636954051704
+    },
+    {
+      "repository_id": 56,
+      "full_name": "lazyprogrammer/machine_learning_examples",
+      "cluster": 0,
+      "center_cost": 0.9331325232724186
+    },
+    {
+      "repository_id": 57,
+      "full_name": "clips/pattern",
+      "cluster": 0,
+      "center_cost": 0.8796846582104332
+    },
+    {
+      "repository_id": 58,
+      "full_name": "firmai/financial-machine-learning",
+      "cluster": 0,
+      "center_cost": 0.9469917047575769
+    },
+    {
+      "repository_id": 59,
+      "full_name": "lawlite19/MachineLearning_Python",
+      "cluster": 0,
+      "center_cost": 0.07332403295870277
+    },
+    {
+      "repository_id": 60,
+      "full_name": "aladdinpersson/Machine-Learning-Collection",
+      "cluster": 0,
+      "center_cost": 0.8594895696307707
+    },
+    {
+      "repository_id": 61,
+      "full_name": "apache/superset",
+      "cluster": 1,
+      "center_cost": 0.6042347383504589
+    },
+    {
+      "repository_id": 62,
+      "full_name": "mwaskom/seaborn",
+      "cluster": 1,
+      "center_cost": 0.7446857509000111
+    },
+    {
+      "repository_id": 63,
+      "full_name": "matplotlib/mplfinance",
+      "cluster": 1,
+      "center_cost": 0.8958752800885046
+    },
+    {
+      "repository_id": 64,
+      "full_name": "pyqtgraph/pyqtgraph",
+      "cluster": 1,
+      "center_cost": 0.8895222532212881
+    },
+    {
+      "repository_id": 65,
+      "full_name": "ResidentMario/missingno",
+      "cluster": 1,
+      "center_cost": 0.7596087476909765
+    },
+    {
+      "repository_id": 66,
+      "full_name": "mckinsey/vizro",
+      "cluster": 1,
+      "center_cost": 0.892597012546058
+    },
+    {
+      "repository_id": 67,
+      "full_name": "holoviz/holoviews",
+      "cluster": 1,
+      "center_cost": 0.5538755439510825
+    },
+    {
+      "repository_id": 68,
+      "full_name": "ResidentMario/geoplot",
+      "cluster": 1,
+      "center_cost": 0.8192081282976649
+    },
+    {
+      "repository_id": 69,
+      "full_name": "developmentseed/lonboard",
+      "cluster": 1,
+      "center_cost": 0.8307293785019731
+    },
+    {
+      "repository_id": 70,
+      "full_name": "tjukanovt/30DayMapChallenge",
+      "cluster": 1,
+      "center_cost": 0.8636142074304181
+    },
+    {
+      "repository_id": 71,
+      "full_name": "DartSteven/Nutify",
+      "cluster": 1,
+      "center_cost": 0.9486298710940966
+    },
+    {
+      "repository_id": 72,
+      "full_name": "glue-viz/glue",
+      "cluster": 1,
+      "center_cost": 0.9150794614133999
+    },
+    {
+      "repository_id": 73,
+      "full_name": "dsmrreader/dsmr-reader",
+      "cluster": 0,
+      "center_cost": 1.0238898358670083
+    },
+    {
+      "repository_id": 74,
+      "full_name": "nalgeon/dataviz",
+      "cluster": 1,
+      "center_cost": 0.843714940274318
+    },
+    {
+      "repository_id": 75,
+      "full_name": "OmooLab/BioxelNodes",
+      "cluster": 1,
+      "center_cost": 0.8129528110485966
+    },
+    {
+      "repository_id": 76,
+      "full_name": "aaronpenne/data_visualization",
+      "cluster": 1,
+      "center_cost": 0.9002905970959918
+    },
+    {
+      "repository_id": 77,
+      "full_name": "PlotSenseAICommunity/PlotSense",
+      "cluster": 1,
+      "center_cost": 0.8146881388962524
+    },
+    {
+      "repository_id": 78,
+      "full_name": "patois/IDACyber",
+      "cluster": 1,
+      "center_cost": 0.4985677127768085
+    },
+    {
+      "repository_id": 79,
+      "full_name": "ryanjgallagher/shifterator",
+      "cluster": 1,
+      "center_cost": 0.9473450851643481
+    },
+    {
+      "repository_id": 80,
+      "full_name": "EtienneCmb/visbrain",
+      "cluster": 1,
+      "center_cost": 0.8092356511553565
+    },
+    {
+      "repository_id": 81,
+      "full_name": "GangCaoLab/CoolBox",
+      "cluster": 1,
+      "center_cost": 0.82572850708918
+    },
+    {
+      "repository_id": 82,
+      "full_name": "caylent/tufte-data-viz",
+      "cluster": 1,
+      "center_cost": 0.8321641939926367
+    },
+    {
+      "repository_id": 83,
+      "full_name": "SjoerdTilmans/sjvisualizer",
+      "cluster": 1,
+      "center_cost": 0.8496141893161009
+    },
+    {
+      "repository_id": 84,
+      "full_name": "arpanjot-coding/Datly",
+      "cluster": 1,
+      "center_cost": 0.9127372289281885
+    },
+    {
+      "repository_id": 85,
+      "full_name": "simonblowsnow/COVID-19-Visualization",
+      "cluster": 1,
+      "center_cost": 0.5079136885144433
+    },
+    {
+      "repository_id": 86,
+      "full_name": "fraisasghar/Machine-Learning-Classification-using-Python",
+      "cluster": 0,
+      "center_cost": 0.8833567471274124
+    },
+    {
+      "repository_id": 87,
+      "full_name": "charlesdedampierre/BunkaTopics",
+      "cluster": 1,
+      "center_cost": 0.43533369119148185
+    },
+    {
+      "repository_id": 88,
+      "full_name": "SciBlend/SciBlend",
+      "cluster": 1,
+      "center_cost": 0.8660401982354942
+    },
+    {
+      "repository_id": 89,
+      "full_name": "Autodesk/hubble",
+      "cluster": 1,
+      "center_cost": 0.7367017265757672
+    },
+    {
+      "repository_id": 90,
+      "full_name": "spacetelescope/jdaviz",
+      "cluster": 1,
+      "center_cost": 0.6953067302295379
+    },
+    {
+      "repository_id": 91,
+      "full_name": "django/django",
+      "cluster": 0,
+      "center_cost": 0.7950691201007449
+    },
+    {
+      "repository_id": 92,
+      "full_name": "tornadoweb/tornado",
+      "cluster": 0,
+      "center_cost": 0.8415734264462587
+    },
+    {
+      "repository_id": 93,
+      "full_name": "frappe/frappe",
+      "cluster": 0,
+      "center_cost": 0.9162615280170416
+    },
+    {
+      "repository_id": 94,
+      "full_name": "sparckles/Robyn",
+      "cluster": 0,
+      "center_cost": 0.8565646213810929
+    },
+    {
+      "repository_id": 95,
+      "full_name": "webpy/webpy",
+      "cluster": 0,
+      "center_cost": 0.8565423444635953
+    },
+    {
+      "repository_id": 96,
+      "full_name": "vibora-io/vibora",
+      "cluster": 0,
+      "center_cost": 0.852119486405186
+    },
+    {
+      "repository_id": 97,
+      "full_name": "spec-first/connexion",
+      "cluster": 0,
+      "center_cost": 0.9139108614018456
+    },
+    {
+      "repository_id": 98,
+      "full_name": "Pylons/pyramid",
+      "cluster": 0,
+      "center_cost": 0.7476480925384792
+    },
+    {
+      "repository_id": 99,
+      "full_name": "etianen/django-reversion",
+      "cluster": 0,
+      "center_cost": 0.9048895994917854
+    },
+    {
+      "repository_id": 100,
+      "full_name": "Neoteroi/BlackSheep",
+      "cluster": 0,
+      "center_cost": 0.8028790868625986
+    },
+    {
+      "repository_id": 101,
+      "full_name": "MasoniteFramework/masonite",
+      "cluster": 0,
+      "center_cost": 0.9312799637858395
+    },
+    {
+      "repository_id": 102,
+      "full_name": "dj-bolt/django-bolt",
+      "cluster": 0,
+      "center_cost": 0.8816594555458521
+    },
+    {
+      "repository_id": 103,
+      "full_name": "tschellenbach/Django-facebook",
+      "cluster": 0,
+      "center_cost": 0.8613598547969454
+    },
+    {
+      "repository_id": 104,
+      "full_name": "marshmallow-code/webargs",
+      "cluster": 0,
+      "center_cost": 0.9353605981096134
+    },
+    {
+      "repository_id": 105,
+      "full_name": "arrobalytics/django-ledger",
+      "cluster": 0,
+      "center_cost": 0.8902177117492069
+    },
+    {
+      "repository_id": 106,
+      "full_name": "emmett-framework/emmett",
+      "cluster": 0,
+      "center_cost": 0.7950691201007449
+    },
+    {
+      "repository_id": 107,
+      "full_name": "dropseed/plain",
+      "cluster": 0,
+      "center_cost": 0.8646689085470931
+    },
+    {
+      "repository_id": 108,
+      "full_name": "ajndkr/lanarky",
+      "cluster": 0,
+      "center_cost": 0.9191047516356974
+    },
+    {
+      "repository_id": 109,
+      "full_name": "feldroy/air",
+      "cluster": 0,
+      "center_cost": 0.8355856936810346
+    },
+    {
+      "repository_id": 110,
+      "full_name": "blacklanternsecurity/badsecrets",
+      "cluster": 0,
+      "center_cost": 0.9306269394956659
+    },
+    {
+      "repository_id": 111,
+      "full_name": "pinax/django-mailer",
+      "cluster": 0,
+      "center_cost": 0.8352391499729894
+    },
+    {
+      "repository_id": 112,
+      "full_name": "TurboGears/tg2",
+      "cluster": 0,
+      "center_cost": 0.8521689990889398
+    },
+    {
+      "repository_id": 113,
+      "full_name": "adilmohak/django-lms",
+      "cluster": 0,
+      "center_cost": 0.8929439079003094
+    },
+    {
+      "repository_id": 114,
+      "full_name": "klen/muffin",
+      "cluster": 0,
+      "center_cost": 0.8538749551875453
+    },
+    {
+      "repository_id": 115,
+      "full_name": "pyGrowler/Growler",
+      "cluster": 0,
+      "center_cost": 0.9191427422944494
+    },
+    {
+      "repository_id": 116,
+      "full_name": "richardbarran/django-photologue",
+      "cluster": 0,
+      "center_cost": 0.8714886491639307
+    },
+    {
+      "repository_id": 117,
+      "full_name": "SkyCascade/SkyLearn",
+      "cluster": 0,
+      "center_cost": 0.8989959245298489
+    },
+    {
+      "repository_id": 118,
+      "full_name": "sparckles/starfyre",
+      "cluster": 0,
+      "center_cost": 0.9004332847442877
+    },
+    {
+      "repository_id": 119,
+      "full_name": "guokr/swagger-py-codegen",
+      "cluster": 0,
+      "center_cost": 0.8792518072522171
+    },
+    {
+      "repository_id": 120,
+      "full_name": "jtauber-archive/django-notification",
+      "cluster": 0,
+      "center_cost": 0.8685984125109187
+    },
+    {
+      "repository_id": 121,
+      "full_name": "Asabeneh/30-Days-Of-Python",
+      "cluster": 0,
+      "center_cost": 0.9855425353777358
+    },
+    {
+      "repository_id": 122,
+      "full_name": "pathwaycom/serviette",
+      "cluster": 0,
+      "center_cost": 1.0040863733415464
+    },
+    {
+      "repository_id": 123,
+      "full_name": "K-Dense-AI/scientific-agent-skills",
+      "cluster": 0,
+      "center_cost": 0.9722941281271753
+    },
+    {
+      "repository_id": 124,
+      "full_name": "volcengine/OpenViking",
+      "cluster": 0,
+      "center_cost": 0.9765275102704976
+    },
+    {
+      "repository_id": 125,
+      "full_name": "searxng/searxng",
+      "cluster": 0,
+      "center_cost": 1.0167678852208328
+    },
+    {
+      "repository_id": 126,
+      "full_name": "sqlmapproject/sqlmap",
+      "cluster": 0,
+      "center_cost": 0.9621227893073274
+    },
+    {
+      "repository_id": 127,
+      "full_name": "jumpserver/jumpserver",
+      "cluster": 0,
+      "center_cost": 0.9665050148729382
+    },
+    {
+      "repository_id": 128,
+      "full_name": "Vonng/ddia",
+      "cluster": 1,
+      "center_cost": 0.9173153550634094
+    },
+    {
+      "repository_id": 130,
+      "full_name": "vanna-ai/vanna",
+      "cluster": 0,
+      "center_cost": 0.9529625269778641
+    },
+    {
+      "repository_id": 131,
+      "full_name": "airbytehq/airbyte",
+      "cluster": 0,
+      "center_cost": 0.9541503587408529
+    },
+    {
+      "repository_id": 132,
+      "full_name": "eosphoros-ai/DB-GPT",
+      "cluster": 0,
+      "center_cost": 0.9818775861420608
+    },
+    {
+      "repository_id": 133,
+      "full_name": "fastapi/sqlmodel",
+      "cluster": 0,
+      "center_cost": 0.9381231545453554
+    },
+    {
+      "repository_id": 134,
+      "full_name": "geldata/gel",
+      "cluster": 0,
+      "center_cost": 0.9987908316128793
+    },
+    {
+      "repository_id": 135,
+      "full_name": "mealie-recipes/mealie",
+      "cluster": 0,
+      "center_cost": 0.9940824937554276
+    },
+    {
+      "repository_id": 136,
+      "full_name": "dbcli/pgcli",
+      "cluster": 0,
+      "center_cost": 1.0371796657855539
+    },
+    {
+      "repository_id": 137,
+      "full_name": "zalandoresearch/fashion-mnist",
+      "cluster": 0,
+      "center_cost": 1.0084195403249412
+    },
+    {
+      "repository_id": 138,
+      "full_name": "sqlalchemy/sqlalchemy",
+      "cluster": 0,
+      "center_cost": 0.9460391482470638
+    },
+    {
+      "repository_id": 139,
+      "full_name": "dbcli/mycli",
+      "cluster": 0,
+      "center_cost": 1.0323822374261409
+    },
+    {
+      "repository_id": 140,
+      "full_name": "mouredev/hello-sql",
+      "cluster": 0,
+      "center_cost": 0.977264836585362
+    },
+    {
+      "repository_id": 141,
+      "full_name": "harelba/q",
+      "cluster": 0,
+      "center_cost": 0.9975468591733474
+    },
+    {
+      "repository_id": 142,
+      "full_name": "dr5hn/countries-states-cities-database",
+      "cluster": 0,
+      "center_cost": 0.9842747234009246
+    },
+    {
+      "repository_id": 143,
+      "full_name": "JerBouma/FinanceDatabase",
+      "cluster": 0,
+      "center_cost": 1.0245613347993074
+    },
+    {
+      "repository_id": 144,
+      "full_name": "skywind3000/ECDICT",
+      "cluster": 0,
+      "center_cost": 1.0069101004492063
+    },
+    {
+      "repository_id": 145,
+      "full_name": "MagicStack/asyncpg",
+      "cluster": 0,
+      "center_cost": 0.9370373137206667
+    },
+    {
+      "repository_id": 146,
+      "full_name": "msiemens/tinydb",
+      "cluster": 0,
+      "center_cost": 1.020250888679197
+    },
+    {
+      "repository_id": 147,
+      "full_name": "ibis-project/ibis",
+      "cluster": 0,
+      "center_cost": 0.9262044417057647
+    },
+    {
+      "repository_id": 148,
+      "full_name": "tconbeer/harlequin",
+      "cluster": 0,
+      "center_cost": 0.983585327534825
+    },
+    {
+      "repository_id": 149,
+      "full_name": "baserow/baserow",
+      "cluster": 0,
+      "center_cost": 0.9559899214401872
+    },
+    {
+      "repository_id": 150,
+      "full_name": "metabrainz/picard",
+      "cluster": 0,
+      "center_cost": 1.0004687129029197
+    }
+  ],
+  "feature_manifest_sha256": "a797ecf4bc99041ed26d45042ae2f6adc78b9957d7663b25fa8205d445284881",
+  "dataset_version": "openpick-149-v4-relations-20261126",
+  "block_weights": {
+    "text": 1.0,
+    "runtime": 0.2,
+    "metadata": 0.1
+  },
+  "feature_columns": {
+    "text": [
+      "000",
+      "100",
+      "academic",
+      "access",
+      "add",
+      "advanced",
+      "agent",
+      "agentic",
+      "agents",
+      "ai",
+      "algorithms",
+      "analysis",
+      "analyze",
+      "annotation",
+      "answers",
+      "api",
+      "application",
+      "applications",
+      "apps",
+      "architecture",
+      "assessment",
+      "assistant",
+      "async",
+      "asynchronous",
+      "asyncio",
+      "audio",
+      "auth",
+      "autocompletion",
+      "automate",
+      "automated",
+      "awesome",
+      "aws",
+      "based",
+      "blender",
+      "build",
+      "building",
+      "built",
+      "centric",
+      "charts",
+      "chat",
+      "chinese",
+      "clean",
+      "client",
+      "cloud",
+      "code",
+      "collection",
+      "common",
+      "comprehensive",
+      "connect",
+      "containing",
+      "control",
+      "conversational",
+      "course",
+      "cross",
+      "csv",
+      "curated",
+      "dashboards",
+      "data",
+      "database",
+      "databases",
+      "dataframes",
+      "deep",
+      "designed",
+      "developer",
+      "development",
+      "dialogue",
+      "directly",
+      "discovery",
+      "django",
+      "document",
+      "drug",
+      "easy",
+      "end",
+      "engine",
+      "engineering",
+      "english",
+      "environment",
+      "etfs",
+      "evidence",
+      "examples",
+      "exploratory",
+      "extension",
+      "facebook",
+      "falcon",
+      "fast",
+      "fastest",
+      "favorite",
+      "feature",
+      "files",
+      "financial",
+      "flexible",
+      "framework",
+      "frameworks",
+      "free",
+      "generation",
+      "generator",
+      "geospatial",
+      "github",
+      "graph",
+      "guide",
+      "high",
+      "hosted",
+      "http",
+      "ide",
+      "images",
+      "including",
+      "interactive",
+      "javascript",
+      "jupyter",
+      "language",
+      "learning",
+      "level",
+      "libraries",
+      "library",
+      "lightweight",
+      "like",
+      "line",
+      "list",
+      "llm",
+      "llms",
+      "local",
+      "low",
+      "machine",
+      "make",
+      "makes",
+      "management",
+      "markets",
+      "matplotlib",
+      "medical",
+      "memory",
+      "middleware",
+      "model",
+      "models",
+      "modern",
+      "module",
+      "mongodb",
+      "multi",
+      "natural",
+      "network",
+      "numpy",
+      "official",
+      "open",
+      "optimized",
+      "platform",
+      "postgres",
+      "powered",
+      "powerful",
+      "practical",
+      "processing",
+      "product",
+      "programming",
+      "project",
+      "providing",
+      "python",
+      "quality",
+      "queries",
+      "questions",
+      "rag",
+      "reactive",
+      "read",
+      "ready",
+      "real",
+      "report",
+      "research",
+      "results",
+      "run",
+      "scientific",
+      "search",
+      "self",
+      "series",
+      "server",
+      "simple",
+      "skill",
+      "skills",
+      "source",
+      "spark",
+      "sql",
+      "sqlite",
+      "standard",
+      "statistical",
+      "support",
+      "syntax",
+      "terminal",
+      "test",
+      "text",
+      "time",
+      "tool",
+      "toolkit",
+      "tools",
+      "unified",
+      "use",
+      "user",
+      "using",
+      "vector",
+      "visualization",
+      "visualizations",
+      "visualize",
+      "web",
+      "weight",
+      "word",
+      "workflows",
+      "world",
+      "writing",
+      "机器学习"
+    ]
+  }
+}
