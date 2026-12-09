@@ -87,7 +87,7 @@ class PickPageTests(unittest.TestCase):
         result = self.submit(WEB_ORIGINAL, WEB_SEARCH)
         self.detail(result.candidates[0], result)
         with patch("services.recommendation.recommend", side_effect=RuntimeError("private diagnostic")):
-            with self.assertLogs("pick_page", level="ERROR"):
+            with self.assertLogs("ui.pick_page", level="ERROR"):
                 self.assertEqual(self.submit("新的项目", WEB_SEARCH).status, "retrieval_unavailable")
         self.assertFalse(self.page.subheader)
         self.assertIn("再次提交", self.page.error[0].value)

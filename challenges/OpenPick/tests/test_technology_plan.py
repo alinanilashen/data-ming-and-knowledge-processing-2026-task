@@ -326,7 +326,7 @@ class PlanPageTests(unittest.TestCase):
         self.assertNotIn("pick_plan_result", self.page.session_state)
 
         with (patch.object(plan, "generate_plans", side_effect=OSError("fixture error")),
-              self.assertLogs("pick_page", level="ERROR")):
+              self.assertLogs("ui.pick_page", level="ERROR")):
             self.page.button(key="pick_generate_plans").click().run()
         self.assertIn("可再次点击生成", self.page.error[0].value)
         self.assertNotIn("pick_plan_result", self.page.session_state)
