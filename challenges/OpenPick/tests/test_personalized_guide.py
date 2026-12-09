@@ -6,7 +6,7 @@ from unittest.mock import Mock, patch
 
 import requests
 
-from pick_page import BUILD_GUIDE_KEY
+from ui.pick_page import BUILD_GUIDE_KEY
 from services import personalized_guide as guide
 from services import deepseek, recommendation, sop_guide, technology_plan
 from services.requirement_analysis import RequirementAnalysis

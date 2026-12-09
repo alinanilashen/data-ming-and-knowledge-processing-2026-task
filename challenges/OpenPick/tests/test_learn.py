@@ -11,7 +11,7 @@ from unittest.mock import patch
 
 from streamlit.testing.v1 import AppTest
 
-from pick_page import BUILD_GUIDE_KEY
+from ui.pick_page import BUILD_GUIDE_KEY
 from services import learn_catalog, technology_plan
 from tests import test_personalized_guide as task5
 from tests import test_sop_guide as task4

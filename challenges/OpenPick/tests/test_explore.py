@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 from streamlit.testing.v1 import AppTest
 
-import explore_page
+from ui import explore_page
 from database.db_manager import BASE_DIR, DB_PATH
 from database.explore_repository import open_snapshot
 from tests import test_sop_guide as build
@@ -139,7 +139,7 @@ class ExplorePageTests(unittest.TestCase):
                 self.assertTrue(any("主键无效" in item.value for item in self.page.warning))
                 self.button("返回项目列表").click().run()
                 self._assert_count(149)
-        with patch("explore_page.load_declarations", side_effect=sqlite3.OperationalError):
+        with patch("ui.explore_page.load_declarations", side_effect=sqlite3.OperationalError):
             self._show_project(91)
             self.assertEqual(self.page.header[0].value, "django/django")
             self.assertTrue(any("直接依赖证据读取失败" in item.value for item in self.page.error))
@@ -149,7 +149,7 @@ class ExplorePageTests(unittest.TestCase):
         with TemporaryDirectory() as directory:
             database = Path(directory) / "fixture.db"
             render = explore_page.render_explore
-            with patch("explore_page.render_explore", side_effect=lambda: render(database)):
+            with patch("ui.explore_page.render_explore", side_effect=lambda: render(database)):
                 self.navigate(EXPLORE)
                 self.assertTrue(any("无法读取项目列表" in item.value for item in self.page.error))
                 self.assertFalse(database.exists())

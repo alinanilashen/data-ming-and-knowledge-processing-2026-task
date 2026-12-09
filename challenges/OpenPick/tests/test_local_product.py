@@ -78,8 +78,8 @@ class LocalProductTests(unittest.TestCase):
         click("收藏知识点")
         click("记录已学习")
         click("返回实践步骤")
-        from explore_page import open_project
-        with patch("explore_page.st.session_state", app.session_state):
+        from ui.explore_page import open_project
+        with patch("ui.explore_page.st.session_state", app.session_state):
             open_project(98)
         app.run()
         click("收藏项目")

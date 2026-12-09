@@ -78,7 +78,7 @@ class ExploreEvidenceTests(TestCase):
         with TemporaryDirectory() as temp:
             bad_rules = Path(temp) / "runtime_evidence.jsonl"
             sources = replace(PlanSources(), rules=bad_rules)
-            with patch("explore_evidence_page.PlanSources", return_value=sources):
+            with patch("ui.explore_evidence_page.PlanSources", return_value=sources):
                 self.section("样本共现")
                 self.assertIn("缺少文件", self.page.warning[0].value)
                 bad_rules.write_text("{}\n", encoding="utf-8")
@@ -93,7 +93,7 @@ class ExploreEvidenceTests(TestCase):
             manifest = json.loads((sources.features / "feature_manifest.json").read_text(encoding="utf-8"))
             manifest["feature_version"] = "wrong"
             (bad_features / "feature_manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
-            with patch("explore_evidence_page.PlanSources", return_value=replace(PlanSources(), features=bad_features)):
+            with patch("ui.explore_evidence_page.PlanSources", return_value=replace(PlanSources(), features=bad_features)):
                 self.section("技术画像")
                 self.assertIn("版本不匹配", self.page.warning[0].value)
                 self.section("样本共现")

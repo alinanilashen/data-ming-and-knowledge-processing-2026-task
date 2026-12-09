@@ -64,7 +64,7 @@ class ExploreGraphDashboardTests(unittest.TestCase):
         self.assertTrue(any("没有该仓库" in x.value for x in self.page.info))
         self.button("返回项目详情")
         self.button("返回项目列表")
-        with patch("explore_page.load_declarations", side_effect=sqlite3.OperationalError):
+        with patch("ui.explore_page.load_declarations", side_effect=sqlite3.OperationalError):
             self.page.button(key="explore_open_91").click().run()
             self.button("查看直接依赖图")
             self.assertEqual(self.page.header[0].value, "django/django")

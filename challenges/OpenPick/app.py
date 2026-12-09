@@ -11,7 +11,7 @@ st.set_page_config(
 from pathlib import Path
 
 from services import deepseek
-from onboarding import (
+from ui.onboarding import (
     apply_tutorial_navigation,
     open_tutorial,
     render_tutorial,
@@ -27,7 +27,7 @@ def navigate(page):
 
 
 def reset_learn_navigation():
-    from learn_page import reset_navigation
+    from ui.learn_page import reset_navigation
 
     reset_navigation()
 
@@ -117,8 +117,8 @@ def open_pick(requirement, project_name="", level=""):
     if not requirement.strip():
         st.session_state["home_empty"] = True
         return
-    from project_context import start_project
-    from pick_page import reset_project_selection
+    from ui.project_context import start_project
+    from ui.pick_page import reset_project_selection
 
     reset_project_selection()
     start_project(project_name)
@@ -132,7 +132,7 @@ apply_tutorial_navigation(PAGES, navigate, open_pick)
 
 page = st.session_state["openpick_navigation"]
 compact = st.session_state.get("openpick_compact", False)
-style = Path(__file__).with_name("openpick_ui.css").read_text(encoding="utf-8")
+style = (Path(__file__).parent / "ui" / "openpick_ui.css").read_text(encoding="utf-8")
 st.html(f"<style>{style}</style>")
 st.html(f'<span class="openpick-layout product-layout{" compact-layout" if compact else ""}" '
         'aria-hidden="true"></span>')
@@ -191,7 +191,7 @@ if page == "首页 Home":
         st.button("浏览技术知识", icon=":material/menu_book:", on_click=go, args=(LEARN,))
 
     from database.explore_repository import open_snapshot, read_catalog
-    from explore_page import open_dashboard, open_project
+    from ui.explore_page import open_dashboard, open_project
     import sqlite3
 
     st.subheader("常见场景")
@@ -231,20 +231,20 @@ if page == "首页 Home":
 # =========================
 
 elif page == "智能选型 Pick":
-    from pick_page import render_pick
+    from ui.pick_page import render_pick
 
     with deepseek.session_credentials(model_config):
         render_pick(lambda: navigate(BUILD), open_settings=open_settings)
 
 elif page == EXPLORE_PAGE:
-    from explore_page import render_explore
+    from ui.explore_page import render_explore
 
     render_explore()
 
 elif page == "实践指南 Build":
-    from build_page import render_build
-    from learn_page import open_from_build, reset_navigation
-    from pick_page import read_build_selection
+    from ui.build_page import render_build
+    from ui.learn_page import open_from_build, reset_navigation
+    from ui.pick_page import read_build_selection
 
     def open_knowledge(location):
         open_from_build(location)
@@ -268,13 +268,13 @@ elif page == "实践指南 Build":
                      open_project_knowledge=open_project_knowledge, open_settings=open_settings)
 
 elif page == "知识学习 Learn":
-    from learn_page import render_learn
+    from ui.learn_page import render_learn
 
     render_learn(navigate)
 
 elif page == "我的项目 My Projects":
-    from my_projects_page import render_projects
-    from pick_page import install_restored_selection
+    from ui.my_projects_page import render_projects
+    from ui.pick_page import install_restored_selection
 
     state = st.session_state
     render_projects(install_restored_selection,
